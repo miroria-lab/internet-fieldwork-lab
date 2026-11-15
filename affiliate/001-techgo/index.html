@@ -3,69 +3,504 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="実務経験2年以上のITエンジニアへ。面接で伝える経験を整理し、テックゴーの選考対策を知る。">
-<title>ITエンジニアの面接準備とテックゴー | Affiliate Fieldwork #001</title>
+<meta name="description" content="実務経験2年以上のITエンジニアへ。自分の経験を面接でどう伝えるか、テックゴーの書類添削・企業別面接対策と利用の流れを紹介します。">
+<title>実務経験を、面接でどう伝える？｜テックゴー紹介</title>
 <style>
-:root{color-scheme:light;--ink:#132723;--muted:#435953;--paper:#f6f7f1;--green:#c6ff78;--line:#ccd8cd}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.8 system-ui,sans-serif}
-.wrap{width:min(100% - 2.5rem,66rem);margin:auto}a{color:inherit;text-underline-offset:.22em}a:focus-visible,button:focus-visible{outline:3px solid #df7023;outline-offset:4px}
-header{background:var(--ink);color:white}.mast{display:flex;justify-content:space-between;gap:1rem;align-items:center;border-bottom:1px solid #60736c;padding:1rem 0}
-.label,.num{font:700 .82rem/1.5 ui-monospace,monospace;letter-spacing:.1em}.pr{border:1px solid currentColor;border-radius:2rem;padding:.15rem .65rem;font-size:.8rem}
-.hero{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:2rem;padding:clamp(3rem,8vw,7rem) 0}.eyebrow,.num{color:#386027}.hero .eyebrow{color:var(--green)}
-h1,h2,p{margin:0 0 1rem}h1{font-size:clamp(2rem,5.5vw,4.4rem);line-height:1.23;letter-spacing:-.05em}h1 strong{color:var(--green)}h2{font-size:clamp(1.55rem,3.7vw,2.6rem);line-height:1.3}.lead{max-width:34rem;color:#e0ebe4}
-.cta{display:inline-flex;align-items:center;gap:1rem;background:var(--green);color:var(--ink);font-weight:800;padding:.8rem 1.2rem;border-radius:.5rem;text-decoration:none}.cta:hover{background:#e0ffb6}.cta-hint{margin:.55rem 0 0;font-size:.82rem;color:#e0ebe4}
-.note{border:1px solid #658077;border-radius:.75rem;padding:1.25rem;background:#1b342e}.note .label{color:var(--green)}.note ol{padding-left:1.6rem;margin:0}.note li{padding:.65rem .25rem;border-top:1px solid #658077}
-section{padding:clamp(2.5rem,6vw,5rem) 0;border-bottom:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.5rem 0 0;padding:0;list-style:none}.steps li{background:white;border:1px solid var(--line);border-radius:.7rem;padding:1rem}.steps b{display:block}.steps p,footer p{color:var(--muted);margin:0}.source{margin-top:1rem;font-size:.9rem;color:var(--muted)}footer{padding:2rem 0 3rem}footer h2{font-size:1.15rem}footer div+div{margin-top:1.5rem}button{margin-top:.5rem;font:inherit;cursor:pointer;padding:.3rem .8rem}
-@media(max-width:44rem){.hero,.steps{grid-template-columns:1fr}.hero{gap:1.5rem}.mast .label{letter-spacing:.03em}}
+:root {
+  color-scheme:light;
+  --ink:#163d32;
+  --text:#253f36;
+  --muted:#52665e;
+  --paper:#f8f8f1;
+  --lime:#d7f889;
+  --line:#d8e1d5;
+  --white:#fff
+}
+* {
+  box-sizing:border-box
+}
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:1rem
+}
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--text);
+  font:16px/1.85 system-ui,-apple-system,"Yu Gothic",sans-serif
+}
+a {
+  color:inherit;
+  text-underline-offset:.25em
+}
+button {
+  font:inherit;
+  cursor:pointer
+}
+a:focus-visible,button:focus-visible,summary:focus-visible {
+  outline:3px solid #bd551d;
+  outline-offset:5px
+}
+h1,h2,h3,p {
+  margin:0
+}
+h1,h2,h3 {
+  line-height:1.45;
+  letter-spacing:-.035em
+}
+h1 {
+  font-size:clamp(2.2rem,4.8vw,3.8rem)
+}
+h2 {
+  font-size:clamp(1.65rem,3vw,2.3rem)
+}
+h3 {
+  font-size:1.2rem
+}
+.wrap {
+  width:min(1100px,calc(100% - 40px));
+  margin:auto
+}
+.skip {
+  position:absolute;
+  left:1rem;
+  top:-8rem;
+  background:white;
+  padding:1rem;
+  z-index:5
+}
+.skip:focus {
+  top:1rem
+}
+.mast {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:1.1rem 0;
+  border-bottom:1px solid var(--line)
+}
+.brand {
+  font-size:.83rem;
+  font-weight:800;
+  letter-spacing:.06em
+}
+.brand span {
+  color:var(--muted);
+  font-weight:400;
+  letter-spacing:0
+}
+.pr {
+  border:1px solid #84948a;
+  border-radius:4px;
+  padding:.1rem .55rem;
+  font-size:.75rem
+}
+.hero {
+  display:grid;
+  grid-template-columns:1.4fr 1fr;
+  gap:3rem;
+  align-items:center;
+  padding:4.2rem 0 3rem
+}
+.eyebrow {
+  font-size:.85rem;
+  font-weight:700;
+  color:#47684b;
+  margin-bottom:1rem
+}
+.hero h1 {
+  margin-bottom:1.4rem
+}
+.hero mark {
+  color:var(--ink);
+  background:linear-gradient(transparent 62%,var(--lime) 62%)
+}
+.lead {
+  max-width:36rem;
+  margin-bottom:1.5rem
+}
+.cta {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:1rem;
+  padding:.95rem 1.3rem;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:800;
+  background:var(--ink);
+  color:white;
+  box-shadow:0 3px 0 #0d291f
+}
+.cta:hover {
+  background:#285c46
+}
+.cta .arrow {
+  font-size:1.2rem
+}
+.hint {
+  font-size:.78rem;
+  color:var(--muted);
+  margin-top:.6rem
+}
+.textlink {
+  display:inline-block;
+  margin-top:1rem;
+  font-size:.85rem
+}
+.hero-aside {
+  background:var(--ink);
+  color:#fff;
+  padding:2rem;
+  border-radius:14px;
+  box-shadow:10px 10px 0 #e5eadb
+}
+.tag {
+  font-size:.75rem;
+  letter-spacing:.1em;
+  font-weight:700
+}
+.hero-aside .tag {
+  color:var(--lime)
+}
+.hero-aside h2 {
+  font-size:1.4rem;
+  margin:1rem 0
+}
+.hero-aside ul {
+  list-style:none;
+  margin:0;
+  padding:0
+}
+.hero-aside li {
+  padding:1rem 0;
+  border-top:1px solid #4c6a5d
+}
+.hero-aside b {
+  color:var(--lime);
+  font-size:.75rem;
+  margin-right:.8rem
+}
+.hero-aside p {
+  font-size:.8rem;
+  color:#d2dfd3;
+  margin-top:.7rem
+}
+.trust {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:1rem 0;
+  gap:1rem;
+  font-size:.88rem;
+  text-align:center
+}
+.trust span+span {
+  border-left:1px solid var(--line)
+}
+section {
+  padding:3.2rem 0;
+  border-bottom:1px solid var(--line)
+}
+section h2 {
+  margin:.6rem 0 1rem
+}
+.intro {
+  max-width:47rem;
+  color:var(--muted)
+}
+.support {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem;
+  margin-top:1.6rem
+}
+.card {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:1.4rem
+}
+.card .number {
+  display:block;
+  font-size:1.8rem;
+  font-weight:300;
+  color:#6a845d;
+  margin-bottom:.7rem
+}
+.card h3 {
+  margin-bottom:.65rem
+}
+.card p {
+  font-size:.92rem;
+  color:var(--muted)
+}
+.source {
+  font-size:.78rem;
+  color:var(--muted);
+  margin-top:1rem
+}
+.fit {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2.5rem
+}
+.fit ul {
+  margin:0;
+  padding-left:1.2rem
+}
+.fit li+li {
+  margin-top:.6rem
+}
+.prepare {
+  background:#eaf0e1;
+  border-radius:10px;
+  padding:1.4rem
+}
+.prepare h3 {
+  margin-bottom:.7rem
+}
+.prepare p {
+  font-size:.9rem
+}
+.flow {
+  list-style:none;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.5rem;
+  margin:1.5rem 0
+}
+.flow li {
+  border-top:3px solid #b9d77e;
+  padding-top:1rem
+}
+.flow b {
+  display:block;
+  margin-bottom:.4rem
+}
+.flow p {
+  font-size:.9rem;
+  color:var(--muted)
+}
+details {
+  background:white;
+  border-top:1px solid var(--line);
+  padding:1rem
+}
+details:last-of-type {
+  border-bottom:1px solid var(--line)
+}
+summary {
+  cursor:pointer;
+  font-weight:700
+}
+details p {
+  font-size:.9rem;
+  color:var(--muted);
+  padding-top:.8rem
+}
+.closing {
+  background:var(--ink);
+  color:white;
+  border-radius:12px;
+  padding:2.2rem;
+  margin:2.5rem 0
+}
+.closing h2 {
+  margin-bottom:.6rem
+}
+.closing p {
+  margin-bottom:1.3rem;
+  color:#e0e9dc
+}
+.closing .cta {
+  background:var(--lime);
+  color:var(--ink)
+}
+.closing .hint {
+  margin:.7rem 0 0;
+  font-size:.8rem
+}
+.mobile-cta {
+  display:none
+}
+footer {
+  padding:1rem 0 3rem
+}
+footer h2 {
+  font-size:1rem;
+  margin-bottom:.5rem
+}
+footer p,footer li {
+  font-size:.8rem;
+  color:var(--muted)
+}
+footer>div {
+  margin-bottom:1.6rem
+}
+footer ul {
+  padding-left:1.2rem
+}
+#analytics-toggle {
+  border:1px solid #7b9182;
+  border-radius:5px;
+  padding:.35rem .7rem;
+  background:white;
+  color:var(--ink);
+  margin-top:.6rem
+}
+.meta {
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+  font-size:.75rem;
+  color:var(--muted);
+  margin-top:1.2rem
+}
+@media(max-width:740px) {
+  .hero {
+    grid-template-columns:1fr;
+    gap:2rem;
+    padding:2.4rem 0
+  }
+  .hero-aside {
+    padding:1.4rem;
+    box-shadow:5px 5px 0 #e5eadb
+  }
+  .support,.flow,.fit {
+    grid-template-columns:1fr
+  }
+  .fit {
+    gap:1.5rem
+  }
+  .trust {
+    gap:.5rem;
+    font-size:.72rem
+  }
+  .trust span {
+    padding:0 .3rem
+  }
+  .card {
+    padding:1.2rem
+  }
+  .card .number {
+    font-size:1.3rem;
+    margin-bottom:.4rem
+  }
+  section {
+    padding:2.3rem 0
+  }
+  .closing {
+    padding:1.5rem
+  }
+  .cta {
+    font-size:.94rem
+  }
+  .mobile-cta {
+    display:block;
+    position:sticky;
+    bottom:0;
+    background:#f8f8f1f5;
+    padding:.7rem 20px calc(.7rem + env(safe-area-inset-bottom));
+    border-top:1px solid var(--line);
+    z-index:2
+  }
+  .mobile-cta .cta {
+    display:flex;
+    width:100%;
+    padding:.65rem
+  }
+  .brand span {
+    display:none
+  }
+  footer {
+    padding-bottom:1rem
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior:auto
+  }
+}
 </style>
 </head>
 <body>
-<header>
-<div class="wrap mast"><span class="label">AFFILIATE FIELDWORK / #001</span><span class="pr">PR</span></div>
-<div class="wrap hero">
+<a class="skip" href="#main">本文へ移動</a>
+<div class="wrap mast"><div class="brand">Internet Fieldwork <span>／ エンジニアの転職準備</span></div><span class="pr">PR｜サービス紹介</span></div>
+<header class="wrap">
+<div class="hero">
 <div>
 <p class="eyebrow">実務経験2年以上のITエンジニアへ</p>
-<h1>技術力はある。<br><strong>面接で伝える準備は？</strong></h1>
-<p class="lead">「何を作ったか」は話せる。「なぜそう作ったか」はどうだろう。ITエンジニア専門の転職エージェント、テックゴーでは、書類添削や模擬面接のサポートを受けられます。</p>
-<a class="cta" data-cta="hero" href="https://tech-go.jp/">テックゴーの選考対策を見る <span aria-hidden="true">↗</span></a>
-<p class="cta-hint">テックゴー公式サイトに移動します</p>
+<h1>実務経験はある。<br>面接で何を<br><mark>アピールすればいい？</mark></h1>
+<p class="lead">職務経歴書にまとめるところから、応募先に合わせた面接練習まで。<strong>テックゴーの選考対策</strong>を、次の転職の準備に。</p>
+<a class="cta" data-cta="hero" href="https://tech-go.jp/service/flow">公式サイトで無料相談を確認する <span class="arrow" aria-hidden="true">↗</span></a>
+<p class="hint">テックゴー公式サイトの「ご利用の流れ」へ移動します</p>
+<a class="textlink" href="#support">まずは支援内容を読む ↓</a>
 </div>
-<aside class="note" aria-label="面接準備メモ">
-<p class="label">面接で聞かれる前に</p>
-<ol><li>どんな課題だった？</li><li>なぜその方法を選んだ？</li><li>結果はどう変わった？</li></ol>
+<aside class="hero-aside" aria-label="テックゴーの選考対策">
+<span class="tag">TECHGO / 選考対策</span>
+<h2>応募する企業に合わせて、<br>経験の伝え方を準備する。</h2>
+<ul><li><b>01</b>応募書類を添削</li><li><b>02</b>企業別の想定質問で対策</li><li><b>03</b>模擬面接を繰り返す</li></ul>
+<p>テックゴー公式「ご利用の流れ」に基づく紹介</p>
 </aside>
 </div>
+<div class="trust" aria-label="サービス概要"><span>ITエンジニア専門</span><span>書類添削・面接対策</span><span>無料転職相談</span></div>
+<div class="meta"><span>編集・運営　Internet Fieldwork Lab</span><span>公式情報確認　2026年11月15日</span></div>
 </header>
-<main class="wrap">
-<section aria-labelledby="prep">
-<p class="num">01 / PREPARE</p>
-<h2 id="prep">面接で話すエピソードを、ひとつ選ぶ。</h2>
-<p>たとえば、一覧画面の表示を速くした経験。自分が担当した範囲を添えて、次の3点をメモしてみましょう。</p>
-<ol class="steps">
-<li><b>課題</b><p>データが増えると、一覧画面の表示が遅くなった。</p></li>
-<li><b>判断</b><p>初回に全件を取得していたので、最初の1ページだけ読む形に変えた。</p></li>
-<li><b>結果</b><p>同じデータ量で、初回表示にかかる時間を変更前後で比べた。</p></li>
-</ol>
+<main id="main" class="wrap">
+<section id="support" aria-labelledby="support-title">
+<p class="tag">選考対策でできること</p>
+<h2 id="support-title">自分の経験を、<br>応募先に伝える準備を。</h2>
+<p class="intro">テックゴーはITエンジニアの転職支援に特化したエージェントです。公式サイトでは、次の選考サポートを案内しています。</p>
+<div class="support">
+<article class="card"><span class="number">01</span><h3>職務経歴書を見直す</h3><p>応募書類をアドバイザーが添削。経歴や担当業務をまとめた書類について相談できます。</p></article>
+<article class="card"><span class="number">02</span><h3>応募先に合わせて対策</h3><p>応募企業ごとの想定質問に基づいて、実践的な面接対策を行います。</p></article>
+<article class="card"><span class="number">03</span><h3>模擬面接で練習する</h3><p>企業人事の視点を持つアドバイザーが、模擬面接を繰り返して支援します。</p></article>
+</div>
+<p class="source">出典　<a href="https://tech-go.jp/service/flow">テックゴー公式「ご利用の流れ」</a></p>
 </section>
-<section aria-labelledby="techgo">
-<p class="num">02 / TECHGO</p>
-<h2 id="techgo">テックゴーで受けられる選考対策</h2>
-<p>テックゴーでは、キャリア相談や求人紹介に加え、担当アドバイザーが応募書類を添削し、模擬面接を行います。書類にまとめる段階から、面接で話す練習まで相談できます。</p>
-<a class="cta" data-cta="service" href="https://tech-go.jp/">テックゴーの選考対策を見る <span aria-hidden="true">↗</span></a>
-<p class="source">サービス情報の出典はテックゴー公式サイト（2026年11月10日確認）。実務経験2年以上は本ページの想定読者です。</p>
+<section class="fit" aria-labelledby="fit-title">
+<div>
+<p class="tag">こんな準備をしたい方へ</p>
+<h2 id="fit-title">求人を見るだけでは、<br>準備が進まないときに。</h2>
+<ul><li>自分の担当業務を、職務経歴書に整理したい</li><li>応募先の面接に向けて、話す練習をしたい</li><li>求人紹介と選考対策をまとめて相談したい</li></ul>
+</div>
+<aside class="prepare">
+<h3>相談前に、ひとつメモするなら</h3>
+<p>最近の担当案件について「自分の担当範囲」「その方法を選んだ理由」「確かめられた結果」を書き出してみましょう。</p>
+<p class="source">編集部からの準備のヒントです。</p>
+<p class="source">本ページの想定読者は実務経験2年以上の方です。利用条件・紹介可能な求人は、公式サイトで確認してください。</p>
+</aside>
 </section>
+<section aria-labelledby="flow-title">
+<p class="tag">相談から選考まで</p>
+<h2 id="flow-title">最初のステップは、キャリア相談。</h2>
+<ol class="flow"><li><b>1　経験や希望を相談</b><p>これまでの経験、スキル、今後の希望をアドバイザーと話します。</p></li><li><b>2　求人紹介・応募先選び</b><p>希望や技術レベルを踏まえて求人を紹介。興味を持った企業へ応募します。</p></li><li><b>3　書類添削・面接対策</b><p>応募先に合わせて準備。内定後は年収や入社条件の交渉も支援します。</p></li></ol>
+<p class="source">出典　<a href="https://tech-go.jp/service/flow">テックゴー公式「ご利用の流れ」</a></p>
+</section>
+<section aria-labelledby="faq-title">
+<p class="tag">申し込み前に</p>
+<h2 id="faq-title">気になることを確認。</h2>
+<details><summary>相談に料金はかかりますか？</summary><p>公式サイトでは「無料転職相談」を案内しています。申し込み時の案内もあわせてご確認ください。</p></details>
+<details><summary>面接対策だけを申し込めますか？</summary><p>公式では、キャリア相談・求人紹介・選考対策の一連の支援として案内しています。面接対策だけの利用を希望する場合は、申し込み前にテックゴーへご確認ください。</p></details>
+<details><summary>実務経験2年以上は、サービスの利用条件ですか？</summary><p>2年以上は本ページの想定読者です。サービス全体の一律の利用条件としては記載していません。経験・職種・勤務地などに応じた支援可否は、公式サイトで確認してください。</p></details>
+</section>
+<div class="closing">
+<h2>次の面接に向けて、<br>経験の伝え方から相談する。</h2>
+<p>テックゴーの支援の流れと、無料相談の案内を確認できます。</p>
+<a class="cta" data-cta="closing" href="https://tech-go.jp/service/flow">公式サイトで無料相談を確認する <span aria-hidden="true">↗</span></a>
+<p class="hint">テックゴー公式サイトへ移動します</p>
+</div>
 </main>
 <footer class="wrap">
-<div>
-<h2>運営者情報</h2>
-<p>本ページの企画・運営は Internet Fieldwork Lab。<a href="https://github.com/miroria-lab/internet-fieldwork-lab">運営リポジトリ</a></p>
-</div>
-<div>
-<h2>プライバシーとアクセス解析</h2>
-<p>許可した場合に限り、Google Analytics 4で閲覧と公式サイトへのボタンのクリックを計測します。GoogleがCookieなどを利用し、データを処理します。設定はこのページで変更できます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによるデータの利用</a></p>
-<button type="button" id="analytics-toggle" hidden>アクセス解析を許可</button>
-</div>
+<div><h2>このページについて</h2><p>テックゴーのサービスを紹介するPRページです。サービスの提供元は株式会社MyVision。本ページの編集・運営は Internet Fieldwork Labです。</p><p><a href="https://github.com/miroria-lab/internet-fieldwork-lab">運営リポジトリ</a> ／ <a href="https://github.com/miroria-lab/internet-fieldwork-lab/issues">本ページの修正連絡</a></p></div>
+<div><h2>情報の出典</h2><ul><li><a href="https://tech-go.jp/">テックゴー公式サイト</a></li><li><a href="https://tech-go.jp/service/flow">テックゴー公式「ご利用の流れ」</a></li><li><a href="https://tech-go.jp/about">テックゴー公式「会社概要」</a></li></ul><p>2026年11月15日確認。求人の内容や支援の条件は変更される場合があります。最新情報は公式サイトでご確認ください。</p></div>
+<div id="privacy"><h2>プライバシーとアクセス解析</h2><p>許可した場合に限り、Google Analytics 4でページ閲覧と公式サイトへのボタンのクリックを計測します。GoogleがCookieなどを利用してデータを処理します。ボタンから計測の許可・停止を変更できます。本ページには個人情報を入力するフォームはありません。修正連絡先のGitHub Issuesへの投稿は公開されるため、個人情報の記入はお控えください。<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによるデータの利用</a></p><button type="button" id="analytics-toggle" hidden>アクセス解析を許可</button><p class="source" id="analytics-status" role="status">アクセス解析は初期状態で停止しています。</p></div>
 </footer>
+<div class="mobile-cta"><a class="cta" data-cta="mobile" href="https://tech-go.jp/service/flow">公式で無料相談を確認 ↗</a></div>
 <script>
 const measurementId = 'G-Y37Z0FFKRE';
 const preferenceKey = 'affiliate-fieldwork-001-analytics';
@@ -79,6 +514,7 @@ try { allowed = localStorage.getItem(preferenceKey) === 'yes'; } catch {}
 function applyPreference() {
   window[disableKey] = !allowed;
   toggle.textContent = allowed ? 'アクセス解析を停止' : 'アクセス解析を許可';
+  document.querySelector('#analytics-status').textContent = allowed ? 'アクセス解析を許可しています。' : 'アクセス解析を停止しています。';
   if (!allowed || started) return;
 
   started = true;
@@ -106,7 +542,7 @@ toggle.addEventListener('click', () => {
 
 document.querySelectorAll('[data-cta]').forEach(link => {
   link.addEventListener('click', () => {
-    if (allowed) window.gtag('event', 'techgo_cta_click', { cta_position: link.dataset.cta });
+    if (allowed) window.gtag('event', 'techgo_cta_click', { cta_position: link.dataset.cta, page_version: 'v3-interview', transport_type: 'beacon' });
   });
 });
 </script>
